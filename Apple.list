@@ -76,7 +76,6 @@ HOST,cn-smp-paymentservices.apple.com,Apple
 HOST,communities.apple.com,Apple
 HOST,configuration.apple.com,Apple
 HOST,configuration.apple.com.akadns.net,Apple
-HOST,courier-push-apple.com.akadns.net,Apple
 HOST,crl-lb.apple.com.akadns.net,Apple
 HOST,crl.apple.com,Apple
 HOST,cstat.apple.com,Apple
@@ -120,12 +119,7 @@ HOST,images.apple.com,Apple
 HOST,images.apple.com.akadns.net,Apple
 HOST,images.apple.com.edgekey.net.globalredir.akadns.net,Apple
 HOST,init-kt.apple.com,Apple
-HOST,init-p01md-lb.push-apple.com.akadns.net,Apple
 HOST,init-p01md.apple.com,Apple
-HOST,init-p01st-lb.push-apple.com.akadns.net,Apple
-HOST,init-p01st.push.apple.com,Apple
-HOST,init-s01st-lb.push-apple.com.akadns.net,Apple
-HOST,init-s01st.push.apple.com,Apple
 HOST,init.ess.apple.com,Apple
 HOST,init.itunes.apple.com,Apple
 HOST,iosapps-ssl.itunes.apple.com,Apple
@@ -174,7 +168,6 @@ HOST,ppq.apple.com,Apple
 HOST,probe.siri.apple.com,Apple
 HOST,prod-support.apple-support.akadns.net,Apple
 HOST,publicassets.cdn-apple.com,Apple
-HOST,push-apple.com.akadns.net,Apple
 HOST,reserve-prime.apple.com,Apple
 HOST,s.mzstatic.com,Apple
 HOST,se-edge.itunes.apple.com,Apple
@@ -1826,8 +1819,6 @@ HOST-WILDCARD,apple.*,Apple
 HOST-WILDCARD,apple.com.*,Apple
 HOST-WILDCARD,appleworldwidedeveloper.*.net,Apple
 HOST-WILDCARD,imac.*,Apple
-HOST-WILDCARD,init*.push-apple.com.akadns.net,Apple
-HOST-WILDCARD,init*.push.apple.com,Apple
 HOST-WILDCARD,ipad.*,Apple
 HOST-WILDCARD,ipadair.*,Apple
 HOST-WILDCARD,ipadmini.*,Apple
